@@ -27,8 +27,8 @@
       { "show": true, "name": "FieldOps Dispatch", "stack": "Node.js, TypeScript, React, MySQL, Docker", "text": "Buyers post jobs and technicians accept them. Uses row locks, idempotency keys and signed webhooks. Tests run on a real MySQL database.", "note": "Built with AI assistance.", "url": "https://github.com/joypaul1/fieldops-dispatch", "link": "Code on GitHub" },
       { "show": true, "name": "Order Management API", "stack": "Laravel, MySQL, PHPUnit", "text": "Products with variants, stock reservation, an order status workflow and JWT roles, covered by 18 feature tests.", "url": "https://github.com/joypaul1/order-management-system", "link": "Code on GitHub" },
       { "show": true, "name": "Gari Mela", "stack": "Next.js, React", "text": "An online bidding platform for used vehicles, built for Rangs Group.", "url": "https://garimela.com", "link": "Live site" },
-      { "show": false, "name": "Blood donor finder", "stack": "Laravel, MySQL", "text": "Search donors by blood group and area, send blood requests, and see who can donate again.", "url": "https://github.com/joypaul1/blooddoner", "link": "Code on GitHub" },
-      { "show": false, "name": "Quiz and survey system", "stack": "Laravel, MySQL", "text": "Two question sets answered over two rounds, difficulty ratings, surveys and Excel question import.", "url": "https://github.com/joypaul1/laravel-Quiz-System", "link": "Code on GitHub" }
+      { "show": true, "name": "Blood donor finder", "stack": "Laravel, MySQL", "text": "Search donors by blood group and area, send blood requests, and see who can donate again.", "url": "https://github.com/joypaul1/blooddoner", "link": "Code on GitHub" },
+      { "show": true, "name": "Quiz and survey system", "stack": "Laravel, MySQL", "text": "Two question sets answered over two rounds, difficulty ratings, surveys and Excel question import.", "url": "https://github.com/joypaul1/laravel-Quiz-System", "link": "Code on GitHub" }
     ]
   },
   "experience": {

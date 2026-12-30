@@ -3,31 +3,46 @@
   "title": "Joy Paul, full-stack engineer",
   "description": "Joy Paul is a full-stack engineer in Dhaka who builds payment, HR and field-operations software with PHP, Node.js, React, MySQL and Oracle.",
   "headline": "Software for payments, approvals and field teams",
-  "intro": "I'm Joy Paul, a full-stack engineer in Dhaka with 6 years of experience. I work in PHP, Node.js and React, on MySQL and Oracle.",
+  "intro": "I'm Joy Paul. For 6 years I have built the systems that companies run on, with PHP, Node.js and React on MySQL and Oracle.",
   "email": "joypaul.bd1997@gmail.com",
   "github": "https://github.com/joypaul1",
   "linkedin": "https://www.linkedin.com/in/joy-paul-b72580197",
   "work": {
     "heading": "What I build at Rangs Group",
     "note": "This code is private, so I describe it here and can talk through it in an interview.",
-    "items": [
-      { "name": "Payment APIs", "stack": "PHP, Oracle", "text": "Payment search, posting and status for Bank Asia and Nagad. Repeated transactions are detected, and partners connect through a gateway with API keys, IP allow-lists and rate limits." },
-      { "name": "Payment portal", "stack": "Node.js, TypeScript, React, Oracle", "text": "The finance team matches payments and creates money receipts here. Row locks stop two people from processing the same submission." },
-      { "name": "Location tracking", "stack": "PHP, Oracle, Google Maps", "text": "Field staff routes and latest position on a map, with offline upload from the mobile app, and live vehicle tracking for the collection team." },
-      { "name": "Travel bills", "stack": "PHP, Oracle", "text": "Trips and documents come from the mobile app. The system calculates distance, sends the bill to a manager and produces monthly reports." },
-      { "name": "Performance reviews", "stack": "PHP, Oracle", "text": "Weighted goals, with ratings by the line manager, department head and HR, and grade reports at the end of the year." },
-      { "name": "Insurance system", "stack": "Node.js, React, Oracle", "text": "Yearly policies, collections, claims and Excel import with error reports. I am the lead contributor in a two-person team." },
-      { "name": "Vehicle resale", "stack": "PHP, Oracle", "text": "Vehicles move from draft to published, with bid history and sales follow-up." },
-      { "name": "HR assistant", "stack": "PHP, Oracle, LLM", "text": "Employees ask questions in Bengali, English or Banglish. The model finds the intent; the answer comes from the HR database, within the user's permissions." }
+    "groups": [
+      {
+        "name": "Payments",
+        "items": [
+          { "name": "Payment APIs", "stack": "PHP, Oracle", "text": "Payment search, posting and status for Bank Asia and Nagad. Repeated transactions are detected, and partners connect through a gateway with API keys, IP allow-lists and rate limits." },
+          { "name": "Payment portal", "stack": "Node.js, TypeScript, React, Oracle", "text": "The finance team matches payments and creates money receipts here. Row locks stop two people from processing the same submission." },
+          { "name": "Insurance system", "stack": "Node.js, React, Oracle", "text": "Yearly policies, collections, claims and Excel import with error reports. I am the lead contributor in a two-person team." }
+        ]
+      },
+      {
+        "name": "Field and sales teams",
+        "items": [
+          { "name": "Location tracking", "stack": "PHP, Oracle, Google Maps", "text": "Field staff routes and latest position on a map, with offline upload from the mobile app, and live vehicle tracking for the collection team." },
+          { "name": "Travel bills", "stack": "PHP, Oracle", "text": "Trips and documents come from the mobile app. The system calculates distance, sends the bill to a manager and produces monthly reports." },
+          { "name": "Vehicle resale", "stack": "PHP, Oracle", "text": "Vehicles move from draft to published, with bid history and sales follow-up." }
+        ]
+      },
+      {
+        "name": "People",
+        "items": [
+          { "name": "Performance reviews", "stack": "PHP, Oracle", "text": "Weighted goals, with ratings by the line manager, department head and HR, and grade reports at the end of the year." },
+          { "name": "HR assistant", "stack": "PHP, Oracle, LLM", "text": "Employees ask questions in Bengali, English or Banglish. The model finds the intent; the answer comes from the HR database, within the user's permissions." }
+        ]
+      }
     ]
   },
   "projects": {
     "heading": "Projects you can open",
     "items": [
-      { "show": true, "name": "FieldOps Dispatch", "stack": "Node.js, TypeScript, React, MySQL, Docker", "text": "Buyers post jobs and technicians accept them. Uses row locks, idempotency keys and signed webhooks. Tests run on a real MySQL database.", "note": "Built with AI assistance.", "url": "https://github.com/joypaul1/fieldops-dispatch", "link": "Code on GitHub" },
+      { "show": true, "name": "FieldOps Dispatch", "stack": "Node.js, TypeScript, React, MySQL, Docker", "text": "Buyers post jobs and technicians accept them. Uses row locks, idempotency keys and signed webhooks. Tests run on a real MySQL database.", "note": "Built with AI assistance.", "url": "https://github.com/joypaul1/fieldops-dispatch", "link": "Code on GitHub", "image": "fieldops", "alt": "FieldOps Dispatch: a technician sees open jobs nearby and their own work orders" },
+      { "show": true, "name": "Gari Mela", "stack": "Next.js, React", "text": "An online bidding platform for used vehicles, built for Rangs Group.", "url": "https://garimela.com", "link": "Live site", "image": "gari", "alt": "Gari Mela home page with vehicle search and brands" },
+      { "show": true, "name": "Blood donor finder", "stack": "Laravel, MySQL", "text": "Search donors by blood group and area, send blood requests, and see who can donate again.", "url": "https://github.com/joypaul1/blooddoner", "link": "Code on GitHub", "image": "blood", "alt": "Blood donor finder home page with buttons to join or search for donors" },
       { "show": true, "name": "Order Management API", "stack": "Laravel, MySQL, PHPUnit", "text": "Products with variants, stock reservation, an order status workflow and JWT roles, covered by 18 feature tests.", "url": "https://github.com/joypaul1/order-management-system", "link": "Code on GitHub" },
-      { "show": true, "name": "Gari Mela", "stack": "Next.js, React", "text": "An online bidding platform for used vehicles, built for Rangs Group.", "url": "https://garimela.com", "link": "Live site" },
-      { "show": true, "name": "Blood donor finder", "stack": "Laravel, MySQL", "text": "Search donors by blood group and area, send blood requests, and see who can donate again.", "url": "https://github.com/joypaul1/blooddoner", "link": "Code on GitHub" },
       { "show": true, "name": "Quiz and survey system", "stack": "Laravel, MySQL", "text": "Two question sets answered over two rounds, difficulty ratings, surveys and Excel question import.", "url": "https://github.com/joypaul1/laravel-Quiz-System", "link": "Code on GitHub" }
     ]
   },
@@ -48,5 +63,13 @@
       { "name": "Operations", "text": "Docker, Git, GitHub Actions, Linux" }
     ]
   },
-  "contact": { "heading": "Hiring, or want to talk through a project?", "text": "Email is the quickest way to reach me." }
+  "contact": { "heading": "Hiring, or want to talk through a project?", "text": "Email is the quickest way to reach me." },
+  "role": "Full-stack engineer in Dhaka, Bangladesh",
+  "education": {
+    "heading": "Education",
+    "items": [
+      { "name": "B.Sc. in Computer Science and Engineering", "text": "Dhaka International University, final semester" },
+      { "name": "Diploma in Computer Management Technology", "text": "Lakshmipur Polytechnic Institute, 2019" }
+    ]
+  }
 }

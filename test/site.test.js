@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 
 const html = readFileSync('dist/index.html', 'utf8');
@@ -18,4 +18,13 @@ test('has no empty values, internal addresses or phone numbers', () => {
 
 test('every menu link has a section', () => {
   for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(html.includes(`id="${id}"`), id);
+});
+
+test('styles, scripts and pictures use paths that also work when the file is opened directly', () => {
+  const files = [...html.matchAll(/(?:src|href)="(?!https:|mailto:|#)([^"]+)"/g)].map(([, path]) => path);
+  assert.ok(files.length > 4);
+  for (const path of files) {
+    assert.ok(!path.startsWith('/'), path);
+    assert.ok(existsSync(`dist/${path}`), path);
+  }
 });

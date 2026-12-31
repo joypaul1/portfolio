@@ -54,6 +54,7 @@ nav { display: flex; flex-wrap: wrap; gap: 0 26px; }
 .groups section { background: var(--card); border-radius: 16px; padding: 28px; }
 .groups article { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); }
 .groups article p { margin-top: 6px; }
+.zoom { display: block; margin-bottom: 12px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .stack { font-size: 14px; }
 
 .dark { background: var(--navy); color: #fff; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(32px, 5vw, 72px); align-items: center; }

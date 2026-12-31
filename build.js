@@ -64,7 +64,7 @@ ${each(shown, (i) => `    <article${i.image ? '' : ' class="plain"'}>${i.image ?
   <p class="note">${esc(c.work.note)}</p>
   <div class="groups">
 ${each(c.work.groups, (g) => `    <section><h3>${esc(g.name)}</h3>
-${each(g.items, (i) => `      <article><h4>${esc(i.name)}</h4><p>${esc(i.text)}</p><p class="stack">${esc(i.stack)}</p></article>`)}
+${each(g.items, (i) => `      <article>${i.image ? `<a class="zoom" href="img/${esc(i.image)}.webp"><img src="img/${esc(i.image)}.webp" alt="${esc(i.alt)}" width="1200" height="${Number(i.height)}" loading="lazy"></a>` : ''}<h4>${esc(i.name)}</h4><p>${esc(i.text)}</p><p class="stack">${esc(i.stack)}</p></article>`)}
     </section>`)}
   </div>
 </section>

@@ -43,12 +43,18 @@
           {
             "name": "Location tracking",
             "stack": "PHP, Oracle, Google Maps",
-            "text": "Field staff routes and latest position on a map, with offline upload from the mobile app, and live vehicle tracking for the collection team."
+            "text": "Field staff routes and latest position on a map, with offline upload from the mobile app, and live vehicle tracking for the collection team.",
+            "image": "location",
+            "height": 321,
+            "alt": "Location tracking page: pick an employee and a date to see their route"
           },
           {
             "name": "Travel bills",
             "stack": "PHP, Oracle",
-            "text": "Trips and documents come from the mobile app. The system calculates distance, sends the bill to a manager and produces monthly reports."
+            "text": "Trips and documents come from the mobile app. The system calculates distance, sends the bill to a manager and produces monthly reports.",
+            "image": "travel-bill",
+            "height": 401,
+            "alt": "Travel bill page: employee ID, start date and end date"
           },
           {
             "name": "Vehicle resale",
@@ -71,12 +77,18 @@
           {
             "name": "Performance reviews",
             "stack": "PHP, Oracle",
-            "text": "Weighted goals, with ratings by the line manager, department head and HR, and grade reports at the end of the year."
+            "text": "Weighted goals, with ratings by the line manager, department head and HR, and grade reports at the end of the year.",
+            "image": "pms",
+            "height": 544,
+            "alt": "Performance review profile page with a sample employee"
           },
           {
             "name": "HR assistant",
             "stack": "PHP, Oracle, LLM",
-            "text": "Employees ask questions in Bengali, English or Banglish. The model finds the intent; the answer comes from the HR database, within the user's permissions."
+            "text": "Employees ask questions in Bengali, English or Banglish. The model finds the intent; the answer comes from the HR database, within the user's permissions.",
+            "image": "assistant",
+            "height": 464,
+            "alt": "HR assistant chat page greeting a sample employee"
           }
         ]
       }

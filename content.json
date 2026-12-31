@@ -22,7 +22,7 @@
           {
             "name": "Payment portal",
             "stack": "Node.js, TypeScript, React, Oracle",
-            "text": "The finance team matches payments and creates money receipts here. Row locks stop two people from processing the same submission.",
+            "text": "The finance team matches payments and creates money receipts here.",
             "image": "payment",
             "height": 486,
             "alt": "Payment collection dashboard with sample data: totals by bank and payment channel"
